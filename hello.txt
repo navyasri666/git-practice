@@ -1,2 +1,1 @@
-Hello Git
-This is my first file
+Learning Git step by step
